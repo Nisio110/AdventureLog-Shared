@@ -35,7 +35,6 @@ void Log::display(){
     << "Area: " << area << "\n";
 }
 void Log::generateID(int &numObject){
-// By dereferencing the pointer to numObject
 // I am able to modify the static numObject value 
 // stored in the class
     ++numLogs;
